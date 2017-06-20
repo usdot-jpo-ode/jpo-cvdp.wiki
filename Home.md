@@ -52,7 +52,7 @@ certainty than when using existing data resources  (e.g., loop detectors)
 - Besides using the original data (data that has not been de-identified), how could a de-identification procedure be
 improved to provide more useful data?
 
-## Transportation Use Cases (Contribution by [Volpe](https://www.volpe.dot.gov)
+## Transportation Use Cases (Contribution by [Volpe](https://www.volpe.dot.gov))
 
 ###  Locations of hard-braking events to identify potential safety issues
 
