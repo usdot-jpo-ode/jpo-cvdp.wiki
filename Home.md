@@ -52,10 +52,9 @@ certainty than when using existing data resources  (e.g., loop detectors)
 - Besides using the original data (data that has not been de-identified), how could a de-identification procedure be
 improved to provide more useful data?
 
-Transportation Use Cases (Contribution by [Volpe](https://www.volpe.dot.gov)
-====================================
+## Transportation Use Cases (Contribution by [Volpe](https://www.volpe.dot.gov)
 
-1.  **Locations of hard-braking events to identify potential safety issues**
+##  Locations of hard-braking events to identify potential safety issues
 
 **Business Case (why should anyone care):**  Crashes are rare events.  At locations with low traffic volumes, there may
 not be enough actual crashes to identify safety issues.  Near-misses occur more frequently, and are typically
@@ -78,7 +77,7 @@ Track Suite
 
 **What alternative data sources exist for this use case?:** probe vehicle accelerometer data (e.g., smart phone)
 
-1.  **Number of turning movements at intersections**
+##  Number of turning movements at intersections
 
 **Business Case (why should anyone care**): On non-freeway facilities, congestion generally occurs in conjunction with
 intersections. To mitigate intersection-related congestion, it is essential to understand the performance of the
@@ -101,7 +100,7 @@ InVehicle\_Turn\_Signal\_Left Device (AA), InVehicle\_Turn\_Signal\_Right (AB), 
 **What alternative data sources exist for this use case?:** Loop detectors, traffic monitoring cameras, manual turning
 movement counts
 
-1.  **Delays at intersections, by turning movement**
+##  Delays at intersections, by turning movement
 
 **Business Case (why should anyone care):** Relieving congestion on roadways can help to reduce travel time for people on
 the road. This may be analyzed by identifying areas where blockages occur, namely intersection that experience delays. A
@@ -124,7 +123,7 @@ InVehicle\_Turn\_Signal\_Left Device (AA), InVehicle\_Turn\_Signal\_Right (AB), 
 **What alternative data sources exist for this use case?:** Loop detectors, traffic monitoring cameras, manual turning
 movement observations
 
-1.  **Signal cycle failures (where a green signal fails to clear a queue)**
+##  Signal cycle failures (where a green signal fails to clear a queue)
 
 **Business Case (why should anyone care):** Some intersections are known to take several signal cycles to clear, this can
 cause drivers to block the intersection and create more congestion. It can also encourage dangerous behavior like
@@ -151,7 +150,7 @@ InVehicle\_Traction\_Control\_Status (Z), InVehicle\_Turn\_Signal\_Left Device (
 
 **What alternative data sources exist for this use case?:** Traffic monitoring cameras
 
-1.  **Queues at known and unknown locations**
+##  Queues at known and unknown locations
 
 **Business Case (why should anyone care):** If people know when queues are likely to occur at given locations, they are
 likely to change their driving behavior if they have the flexibility to do so. Just by giving this information, people
@@ -178,7 +177,7 @@ InVehicle\_Traction\_Control\_Status (Z), InVehicle\_Turn\_Signal\_Left Device (
 
 **What alternative data sources exist for this use case?:** Loop detectors
 
-1.  **Shockwaves on a freeway**
+##  Shockwaves on a freeway
 
 **Business Case (why should anyone care):** Can we determine if road characteristics are to blame for the origin of
 shockwaves or if driver behavior is more likely the case, or even if a combination of factors contribute to this
@@ -199,7 +198,7 @@ InVehicle\_Turn\_Signal\_Right (AB), InVehicle\_Wiper\_Status (AC), InVehicle\_Y
 
 **What alternative data sources exist for this use case?:** probe vehicle data
 
-1.  **Space mean speed**
+##  Space mean speed
 
 **Business Case (why should anyone care):** Optimization of routing may require you to take a circuitous routing or more
 mileage than a more direct route if fastest time is desired over shortest route. When space is divided into a grid or
@@ -221,7 +220,7 @@ InVehicle\_Wiper\_Status (AC)
 **What alternative data sources exist for this use case?:** probe vehicle accelerometer data (e.g., smart phone), GPS
 devices – when aggregated over time, Waze
 
-1.  **Delay**
+##  Delay
 
 **Business Case (why should anyone care):**
 
@@ -236,7 +235,7 @@ InVehicle\_Longitudinal\_Accel (T), InVehicle\_Longitudinal\_Speed (U), InVehicl
 
 **What alternative data sources exist for this use case?:** Waze
 
-1.  **Detailed driving cycles (second-by-second speed, acceleration, deceleration), as input to energy/ emissions models**
+##  Detailed driving cycles (second-by-second speed, acceleration, deceleration), as input to energy/ emissions models
 
 **Business Case (why should anyone care):** Understanding how people use their cars can help to determine what their
 energy usage is for vehicles and if known may also help to encourage different driving behaviors. The detailed driving
@@ -259,7 +258,7 @@ energy/ emissions
 
 **What alternative data sources exist for this use case?:** drive cycles for emissions models, on-board computer data
 
-1.  **Origin-destination locations**
+##  Origin-destination locations
 
 **Business Case (why should anyone care):** First Mile – Last Mile information is critical in transportation planning to
 determine how people can be best served in their mobility and transportation needs. Understanding where people are
@@ -276,7 +275,7 @@ suburbs vs. densely populated city with multiple places of interest.
 **What alternative data sources exist for this use case?:** Voluntary “check-in” data via smart phones can also indicate
 where people are going, business records of transactions/ sales
 
-1.  **Detailed trip routing**
+##  Detailed trip routing
 
 **Business Case (why should anyone care):**
 
@@ -296,7 +295,7 @@ Waze (real time) and the Google Maps/ MapQuest (statically)?
 **What alternative data sources exist for this use case?:** Voluntary “check-in” data via smart phones can also indicate
 where people are going
 
-1.  **Travel time**
+##  Travel time
 
 **Business Case (why should anyone care):** If people know how long their intended trip will take at different times of
 the day, perhaps they may change their driving behavior if they have the flexibility to do so. Just by giving this
